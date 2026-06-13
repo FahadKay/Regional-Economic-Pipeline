@@ -1,0 +1,9 @@
+# Environments
+.env
+__pycache__/
+
+# Data files (GitHub is for code, not large datasets)
+data/
+*.xlsx
+*.csv
+*.json
